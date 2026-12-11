@@ -6,7 +6,7 @@ import { defineConfig } from "astro/config";
 // framework ships; the few interactive pieces are small vanilla TS modules.
 export default defineConfig({
   // Canonical origin for URLs, sitemap, and social cards. Override with SITE_URL.
-  site: process.env.SITE_URL || "https://kunalgoenka.com",
+  site: process.env.SITE_URL || "https://kunal-goenka-portfolio.vercel.app",
   output: "static",
   trailingSlash: "ignore",
   build: { format: "directory", inlineStylesheets: "always" },

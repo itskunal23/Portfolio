@@ -13,12 +13,10 @@ A custom-built portfolio using Astro (static site generation), TypeScript (type 
 - **Language**: TypeScript 5.x (strict mode)
 - **Styling**: Tailwind CSS 3.x + custom design tokens
 - **Deployment**: Vercel (edge functions, automatic HTTPS)
-- **Analytics**: Vercel Analytics + Speed Insights
 - **Fonts**: System font stack (SF Pro / Inter fallback)
 
 ## Demo
 **Live**: https://kunal-goenka-portfolio.vercel.app/
-**Custom Domain**: https://kunalgoenka.com/
 
 ## Installation
 ```bash
@@ -40,7 +38,7 @@ npm run build
 npm run preview
 
 # Type checking
-npm run check
+npm run typecheck
 ```
 
 ## Architecture
