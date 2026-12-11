@@ -16,6 +16,8 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/kunalgoenka23/",
     github: "https://github.com/itskunal23",
     repo: "https://github.com/itskunal23/Portfolio",
+    lifeos: "https://github.com/itskunal23/LifeOS",
+    meridio: "https://github.com/itskunal23/meridio",
     resume: "/files/kunal-goenka-resume.pdf"
   },
   /** Résumé summary, in Kunal's words from the résumé he supplied (November 2026). */

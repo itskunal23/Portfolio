@@ -165,7 +165,7 @@ test.describe("links", () => {
       ]);
       for (const u of urls) {
         const url = new URL(u);
-        if (url.origin !== "http://localhost:4321" && !url.hostname.endsWith("kunalgoenka.com")) continue;
+        if (url.origin !== "http://localhost:4321" && !url.hostname.endsWith("kunal-goenka-portfolio.vercel.app")) continue;
         const local = `http://localhost:4321${url.pathname}`;
         if (seen.has(local)) continue;
         seen.add(local);
