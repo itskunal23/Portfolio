@@ -13,12 +13,14 @@ interface Props {
   /** Extra JSON-LD objects for this page. */
   schema?: object[];
   noindex?: boolean;
+  /** Site-relative path of a page-specific social image. */
+  image?: string;
 }
 
-const { title, description = profile.description, path, schema = [], noindex = false } = Astro.props;
+const { title, description = profile.description, path, schema = [], noindex = false, image = "/og.png" } = Astro.props;
 const fullTitle = title ? `${title} | Kunal Goenka` : "Kunal Goenka | AI Engineer at Boeing";
 const canonical = new URL(path, Astro.site).toString();
-const ogImage = new URL("/og.png", Astro.site).toString();
+const ogImage = new URL(image, Astro.site).toString();
 
 const person = {
   "@context": "https://schema.org",
