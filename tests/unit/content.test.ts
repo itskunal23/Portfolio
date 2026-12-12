@@ -63,7 +63,7 @@ describe("factual accuracy against LinkedIn", () => {
   it("keeps role dates exactly as listed", () => {
     const roles = experience.flatMap((e) => e.roles.map((r) => `${r.title}|${r.start}|${r.end}`));
     expect(roles).toEqual([
-      "Data Scientist|Jan 2026|Present",
+      "AI Engineer|Jan 2026|Present",
       "Data Scientist|Jul 2025|Jan 2026",
       "Supplier Quality Intern|Jun 2024|Aug 2024",
       "Technology Analyst|Aug 2023|Jan 2024"

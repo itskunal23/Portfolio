@@ -55,7 +55,7 @@ export const questions: FitQuestion[] = [
         label: "Data science",
         strength: "direct",
         evidence: [
-          { text: "Data Scientist at Boeing since July 2025", href: "/experience/" },
+          { text: "At Boeing since July 2025: Data Scientist, now AI Engineer", href: "/experience/" },
           { text: "Entity resolution that cut a monthly task from 80 hours to 4", href: work("ncr-entity-resolution") },
           { text: "Unsupervised clustering for skill-gap analysis", href: work("skill-gap") }
         ]

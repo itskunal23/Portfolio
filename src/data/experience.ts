@@ -8,7 +8,7 @@ export const experience: Employer[] = [
     arrangement: "Full-time, hybrid. Joined July 2025 as a new graduate.",
     roles: [
       {
-        title: "Data Scientist",
+        title: "AI Engineer",
         team: "Enterprise AI & Data (EAI&D)",
         start: "Jan 2026",
         end: "Present",
@@ -19,10 +19,10 @@ export const experience: Employer[] = [
         },
         impact: ["95% less NCR matching time", "630+ hiring managers served", "CTO's Performance & Innovation Award"],
         points: [
-          "Cut Nonconformance Report (NCR) engineering cycle time by 95%, from 80 to 4 hours per aircraft program each month, with an automated entity-resolution pipeline that combines heuristic rules with transformer-based semantic matching.",
+          "Cut Nonconformance Report (NCR) engineering cycle time by 95%, monthly engineering effort from 80 to 4 hours, with an automated entity-resolution pipeline that combines heuristic rules with transformer-based semantic matching.",
           "Architected an enterprise agentic RAG platform on Model Context Protocol (MCP) tool servers, with hybrid retrieval (dense vectors and BM25), relational databases, multi-step query decomposition, schema-validated tool execution, and automated citation self-evaluation.",
           "Engineered an automated defense document ingestion pipeline on Amazon S3 that turns unstructured aerospace PDFs and legacy spreadsheets into structured, searchable vector metadata across 4,500+ knowledge objects, at sub-1.2-second P95 retrieval latency.",
-          "Deployed citation-grounded semantic search across 3,000+ pages of airline safety manuals, with confidence-based routing that flags low-confidence predictions for human review and continuous improvement through active learning.",
+          "Engineered an aviation safety system that analyzes manuals of up to 3,000 pages against 350+ safety requirements, cutting manual review effort by 65% through citation-grounded, evidence-based validation, with confidence-based routing that flags low-confidence predictions for human review and continuous improvement through active learning.",
           "Led the architecture and end-to-end development of an intern-recruiting platform on Azure Government Cloud for 630+ hiring managers, using Amazon Kiro's spec-driven agentic workflows to build PDF candidate parsing, hiring, conflict-of-interest compliance, interviews, rankings, offers, and Workday integration.",
           "Received the CTO's Performance & Innovation Award for the architecture and platform engineering behind the enterprise 2026 AI Summit, which reached 6.8K unique users and 24K page views."
         ],

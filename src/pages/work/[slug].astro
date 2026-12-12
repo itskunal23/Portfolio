@@ -48,7 +48,6 @@ const schema = [
           <li aria-current="page">{p.title}</li>
         </ol>
       </nav>
-      <a class="back" href="/work/">Work</a>
       <h1>{p.title}</h1>
       <p class="summary tone-swap">
         <span class="tone-plain">{p.plain}</span>
@@ -85,14 +84,15 @@ const schema = [
       )
     }
 
+    <section class="wrap result" aria-labelledby="result">
+      <h2 id="result" class="visually-hidden">Outcome</h2>
+      <p class="result-text">{p.outcome.text}</p>
+    </section>
+
     <div class="wrap body">
       <section aria-labelledby="problem">
         <h2 id="problem">Problem</h2>
         <div class="prose"><p>{p.problem}</p></div>
-      </section>
-      <section aria-labelledby="context">
-        <h2 id="context">Why it mattered</h2>
-        <div class="prose"><p>{p.context}</p></div>
       </section>
       <section aria-labelledby="approach">
         <h2 id="approach">Approach</h2>
@@ -119,18 +119,17 @@ const schema = [
           </section>
         )
       }
-      <section aria-labelledby="result">
-        <h2 id="result">Outcome</h2>
-        <div class="prose"><p>{p.outcome.text}</p></div>
-      </section>
       <section aria-labelledby="stack">
         <h2 id="stack">Technologies</h2>
         <ul class="tags">{p.stack.map((s) => <li>{s}</li>)}</ul>
       </section>
-      <section aria-labelledby="scope">
+      <details class="more-detail">
+        <summary>Why it mattered, and a note on scope</summary>
+        <h2 id="context">Why it mattered</h2>
+        <div class="prose"><p>{p.context}</p></div>
         <h2 id="scope">A note on scope</h2>
         <p class="scope">{p.scope}</p>
-      </section>
+      </details>
     </div>
 
     <nav class="wrap next" aria-label="Next project">
@@ -162,7 +161,13 @@ const schema = [
 
   .crumbs li + li::before {
     content: "/";
+    margin-right: 0.5rem;
     color: var(--ink-2);
+  }
+
+  .crumbs li {
+    display: flex;
+    align-items: center;
   }
 
   .crumbs a {
@@ -183,24 +188,6 @@ const schema = [
   .crumbs [aria-current="page"] {
     color: var(--ink);
     pointer-events: none;
-  }
-
-  .back {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    color: var(--ink-2);
-    font-weight: 500;
-  }
-
-  .back::before {
-    content: "";
-    width: 7px;
-    height: 7px;
-    margin-right: 0.6rem;
-    border-left: 1.5px solid currentColor;
-    border-bottom: 1.5px solid currentColor;
-    transform: rotate(45deg);
   }
 
   h1 {
@@ -312,6 +299,35 @@ const schema = [
   .scope {
     max-width: 60ch;
     color: var(--ink-2);
+  }
+
+  .result {
+    padding-top: 1.5rem;
+  }
+
+  .result-text {
+    max-width: 52ch;
+    font-size: var(--step-1);
+    line-height: 1.4;
+  }
+
+  .more-detail {
+    display: grid;
+    gap: 0.75rem;
+    max-width: var(--measure);
+  }
+
+  .more-detail summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .more-detail h2 {
+    font-size: var(--step-0);
+    margin-top: 0.75rem;
   }
 
   .next a {

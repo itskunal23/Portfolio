@@ -85,7 +85,7 @@ export const projects: Project[] = [
     slug: "ncr-entity-resolution",
     title: "NCR parts matching",
     summary:
-      "Entity resolution that pairs deterministic heuristics with transformer-based semantic matching against the parts catalog. NCR cycle time down 95%, from 80 to 4 hours per aircraft program each month.",
+      "Entity resolution that pairs deterministic heuristics with transformer-based semantic matching against the parts catalog. NCR cycle time down 95%, with monthly engineering effort cut from 80 to 4 hours.",
     plain: "Automated a tedious matching job engineers did by hand, so a monthly task that took about 80 hours now takes about 4.",
     org: "Boeing",
     team: "Enterprise AI & Data",
@@ -93,7 +93,7 @@ export const projects: Project[] = [
     role: "Engineer",
     featured: true,
     problem:
-      "Resolving Nonconformance Reports (NCRs) meant engineers matching free-text records to the correct parts in the Illustrated Parts Catalog by hand. It took about 80 hours per aircraft program, every month.",
+      "Resolving Nonconformance Reports (NCRs) meant engineers matching free-text records to the correct parts in the Illustrated Parts Catalog by hand. It took about 80 hours of engineering effort every month.",
     context:
       "Those hours were skilled engineering time spent on reconciliation instead of engineering, and the work recurred for every program it touched.",
     approach: [
@@ -128,13 +128,13 @@ export const projects: Project[] = [
       "Engineered the automated pipeline that pairs heuristic rules with transformer-based semantic matching."
     ],
     stack: ["Python", "Transformer models", "Entity resolution", "Heuristic matching"],
-    card: { plain: { value: "95%", label: "less engineering cycle time" }, engineer: { value: "80 → 4 h", label: "per aircraft program, each month" } },
+    card: { plain: { value: "95%", label: "less engineering cycle time" }, engineer: { value: "80 → 4 h", label: "monthly engineering effort" } },
     outcome: {
       metrics: [
         { value: "95%", label: "less engineering cycle time" },
-        { value: "80 to 4", label: "hours per aircraft program, each month" }
+        { value: "80 to 4", label: "hours of monthly engineering effort" }
       ],
-      text: "The monthly matching work for an aircraft program dropped from about 80 hours to about 4."
+      text: "The monthly matching work dropped from about 80 hours to about 4."
     },
     decisions: [
       {
@@ -358,7 +358,7 @@ export const projects: Project[] = [
     slug: "safety-manual-search",
     title: "Safety manual search with human review",
     summary:
-      "Citation-grounded semantic search across 3,000+ pages of airline safety manuals, with confidence-score routing that sends low-confidence predictions to human review and feeds an active-learning loop.",
+      "Safety-requirement validation of airline manuals of up to 3,000 pages against 350+ requirements, cutting manual review effort by 65%, with confidence-score routing that sends low-confidence predictions to human review and feeds an active-learning loop.",
     plain: "Search for airline safety manuals that shows exactly where each answer came from, and asks a person when it isn't sure.",
     org: "Boeing",
     team: "Enterprise AI & Data",
@@ -378,7 +378,7 @@ export const projects: Project[] = [
       caption: "Illustrative routing. The amber path is where a person takes over.",
       nodes: [
         { id: "question", label: "Question", col: 1, row: 1, kind: "source", detail: "A question about procedures in the safety manuals." },
-        { id: "retrieve", label: "Retrieve", col: 2, row: 1, detail: "Semantic search finds the relevant passages across 3,000+ pages." },
+        { id: "retrieve", label: "Retrieve", col: 2, row: 1, detail: "Semantic search finds the relevant passages across manuals of up to 3,000 pages." },
         { id: "draft", label: "Cited answer", col: 3, row: 1, detail: "The answer cites the passages it relies on." },
         { id: "gate", label: "Confidence", col: 4, row: 1, kind: "gate", detail: "Each prediction is scored. Low confidence routes to a person instead of straight to the user." },
         { id: "deliver", label: "Answer", col: 5, row: 1, kind: "output", detail: "Confident answers go to the user with their citations." },
@@ -401,9 +401,13 @@ export const projects: Project[] = [
     },
     contribution: ["Deployed the citation-grounded search and its confidence-based review routing."],
     stack: ["Semantic search", "Citation grounding", "Confidence scoring", "Active learning"],
-    card: { plain: { value: "3,000+", label: "pages of safety manuals searchable" } },
+    card: { plain: { value: "65%", label: "less manual review effort" } },
     outcome: {
-      metrics: [{ value: "3,000+", label: "pages of safety manuals searchable" }],
+      metrics: [
+        { value: "65%", label: "less manual review effort" },
+        { value: "350+", label: "safety requirements checked" },
+        { value: "3,000", label: "pages, the longest manual handled" }
+      ],
       text: "Grounded answers across the manuals, with uncertain cases going to a person and improving the system over time."
     },
     decisions: [

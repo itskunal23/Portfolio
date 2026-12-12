@@ -17,10 +17,10 @@ All content lives in typed data files under `src/data/`. `tests/unit/content.tes
 | ELORA NLP tasks | Translation, NER, ethics classification, thematic prediction | v1: theme, sentiment, operational risk | **LinkedIn tasks.** |
 | Recruiting platform adoption | 630+ hiring managers | v1 also claimed 100+ intern requests in the first month and 1,200+ résumés stored | **Extra figures removed** (not on LinkedIn). |
 | Recruiting platform team size | Not stated | Résumé: directed a 7-person team | Kept, from the résumé. |
-| Safety manual search | "airline safety manuals spanning 3,000+ pages" | Résumé: "airline maintenance manuals" | **LinkedIn wording.** |
-| Boeing roles and dates | EAI&D Jan 2026–Present (Arlington); ELORA Jul 2025–Jan 2026 (Charleston) | Résumé: one role, Jul 2025–Present | **LinkedIn.** Shown as two roles under one employer. |
+| Safety manual search | "manuals of up to 3,000 pages against 350+ safety requirements, reducing manual review effort by 65%" (updated December 2026) | Résumé: "airline maintenance manuals" | **LinkedIn wording**, including the 350+ and 65% figures. |
+| Boeing roles and dates | AI Engineer, EAI&D Jan 2026–Present (Arlington); Data Scientist, ELORA Jul 2025–Jan 2026 (Charleston) | Résumé: one role, Jul 2025–Present | **LinkedIn.** Shown as two roles under one employer. |
 | Georgia Tech dates | Aug 2026 – May 2028 | Résumé: Aug 2025 – Present | **LinkedIn.** |
-| NCR cycle time | 80 → 4 hours "per aircraft program monthly" | Same figures, without "monthly" | LinkedIn wording, including "each month". |
+| NCR cycle time | "cutting monthly engineering effort from 80 to 4 hours" (updated December 2026) | Earlier text: "per aircraft program" | **LinkedIn wording.** "Per aircraft program" removed. |
 | NCR human review band | Not stated | v1: mid-confidence results went to human review | **Removed** from the NCR case study. |
 | Phone number | Not public on the profile | Was in the v1 structured data | **Removed** from the site. |
 
@@ -34,12 +34,13 @@ Each project card shows one figure, with a technical figure in Engineer mode (`c
 
 | Project | Default | Engineer mode |
 | --- | --- | --- |
-| NCR parts matching | 95% less engineering cycle time | 80 → 4 h per aircraft program, each month |
+| NCR parts matching | 95% less engineering cycle time | 80 → 4 h monthly engineering effort |
 | Recruiting platform | 630+ hiring managers | 7-person team directed (résumé) |
 | Multilingual survey NLP | 100K+ responses in 10+ languages | F1 0.90–0.98 across evaluated tasks |
 | Document ingestion | 4,500+ knowledge objects | <1.2 s P95 retrieval latency |
 | Skill gap MVP | Under 6 weeks to MVP | 5-person team led |
-| Safety manual search, DineSmart | 3,000+ pages; 48 hours | No separate figure exists, so the default stays |
+| Safety manual search | 65% less manual review effort | 350+ requirements, manuals up to 3,000 pages |
+| DineSmart | 48 hours | No separate figure exists, so the default stays |
 | Agentic RAG | None | None, until a figure is approved |
 
 ## Technical detail taken from the résumé
